@@ -1,0 +1,6 @@
+# Third-party design (CC BY-NC), kept locally for reference only
+original_thingiverse/
+cad/original_thingiverse_inspection.sc
+renders/*.STL.png
+
+.DS_Store
