@@ -73,7 +73,7 @@ Each unit needs three axis modules (Y, Z, axial) plus five single parts. Dimensi
 | **PivotBlock** | 1 | 44 × 36 flange + Ø26 boss | Ø16 bore × 18 deep. Split clamp with an M4 pinch screw through a side ear; this is the tilt lock |
 | **PivotHub** | 1 | 40 × 32 × 6 flange + Ø16 × 17.5 shaft | Bolts under the axial AxisBase. In metal, make it a turned steel shaft |
 | **HolderClamp** + **Strap** | 1 + 1 | 44 × 36 base, 15 mm rib | 90° V-groove 10 wide × 5 deep: seats any rod from 4.8 to 12.7 mm. The rod axis sits 15.7 mm above the carriage and clears the micrometer bracket |
-| **MicSleeve_9p5** | as needed | Ø12 / Ø9.6 × 16, split | Lets cheap 0–13 mm micrometer heads (9.5 mm stem) fit the Ø12 bore |
+| **MicSleeve_9p5** | as needed | Ø12 / Ø9.6 × 16, split | Lets 9.5 mm-stem micrometer heads fit the Ø12 bore; MicSleeve_10 does the same for 10 mm stems (Mitutoyo 150-801) |
 | **BasePlate** | 1 | 110 × 140 × 10 | Four 6.8 mm slots for 1/4-20 bolts, 4" (101.6 mm) apart across the plate. Each slot gives 1" of X adjustment, so the plate lands anywhere on a Thorlabs imperial breadboard (1/4-20 on a 1" grid). Use washers under the screw heads. M4 holes for the Y module (changed 2026-11-30 for your steel breadboard; the magnetic-base hole was removed) |
 
 There are two standard interfaces:
@@ -101,7 +101,7 @@ That file has the per-stage parts, screw lengths, assembly order, tests and go/n
 
 ### Print (PETG preferred over PLA because it creeps less)
 - 0.2 mm layers, 5–6 perimeters, 40–60 % gyroid infill. Print the AxisBase and CarriagePlate flat.
-- The STLs in `stl/` are already laid on their print faces. Per unit: 3 AxisBase, 3 CarriagePlate, and 1 each of ZBracket, PivotBlock, PivotHub, HolderClamp, Strap and BasePlate. Print MicSleeves if you use 0–13 mm heads.
+- The STLs in `stl/` are already laid on their print faces. Per unit: 3 AxisBase, 3 CarriagePlate, and 1 each of ZBracket, PivotBlock, PivotHub, HolderClamp, Strap and BasePlate. Print MicSleeves to suit your heads' stems (1e for the 150-801).
 - **Holes are modeled at aluminum tap-drill sizes** (M3 Ø2.5, M4 Ø3.3). In plastic, cut threads with a hand tap or use thread-forming screws. The research recommends heat-set inserts. If you want them, I'll open the M4 interface holes to insert size, about Ø5.6, in a printed-only variant.
 - **Rails on plastic:** for the first fit-and-ergonomics print, screw the MGN9 rail straight into the printed groove. For the stiffness tests in phase 2, bond a 3 mm steel or aluminum flat strip under the rail first. A rail on bare PLA is not flat enough and creeps under preload (`research_components.md`).
 
@@ -110,7 +110,7 @@ That file has the per-stage parts, screw lengths, assembly order, tests and go/n
 | Item | Qty | Price, approx. |
 |---|---|---|
 | MGN9H block + standard **100 mm** MGN9 rail, no cutting. It exits through a notch under the end wall (changed 2026-11-30). Clones are fine for the prototype. **Ask for Z0 or Z1 preload.** Avoid ZF ("free"), which has 4–10 µm of built-in clearance; many clones ship as ZF. Genuine HIWIN MGN9 is about 37 N/µm at Z0 and 48 N/µm at Z1 | 3 | about $10 each, or $39 for 400 mm + 4 blocks |
-| Micrometer head for Y and Z: 0–13 mm, 9.5 mm stem (AliExpress, untested quality) **or** Mitutoyo 148-801 (0–13 mm, 9.5 mm stem, SR4 spherical face, ±2 µm, 0.5 mm/turn) | 2 | $9–15 each, or about $80–86 for the Mitutoyo |
+| Micrometer head for Y and Z: **0–25 mm** (decided 2026-11-30, giving 25 mm travel on every axis). Mitutoyo 150-801, or a cheap 0–25 mm head with a 9.5, 10 or 12 mm plain stem. 0–13 mm heads (Mitutoyo 148-801) also fit, but limit the axis to 13 mm | 2 | about $89 each for the Mitutoyo |
 | **Axial head (recommended): Mitutoyo 150-801.** 0–25 mm, **10 mm stem**, SR4 spherical face, ±2 µm, 10 µm graduations | 1 | about $89 (Penn Tool; confirm stock) |
 | *Axial luxury option:* Mitutoyo 153-203, 0–25 mm, non-rotating spindle with a flat carbide face | 1 | $166. Check its stem diameter against the Ø12 bore |
 | MicSleeve_9p5 / MicSleeve_10 (printed) | as needed | Adapts a 9.5 or 10 mm stem to the Ø12 bore. In metal, bore the bracket to the stem instead |

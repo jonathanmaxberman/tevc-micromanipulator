@@ -26,16 +26,16 @@ STLs are in `stl/stageN_*`, already laid flat for printing. Files in each folder
 | 1a_BasePlate | 1 | 110 × 140 × 10 mm. The biggest print. 4 slots for 1/4-20, 4" apart |
 | 1b_AxisBase | 1 | 116 × 58 × 36 mm |
 | 1c_CarriagePlate | 1 | 44 × 36 × 8 mm |
-| 1d or 1e MicSleeve | 1 | 1d for a 9.5 mm micrometer stem (148-801 or cheap heads), 1e for a 10 mm stem (150-801). Not needed with a 12 mm stem |
+| 1d or 1e MicSleeve | 1 | 1e for a 10 mm stem (Mitutoyo 150-801), 1d for a 9.5 mm stem. Not needed with a 12 mm stem |
 
 ### Buy
 
 | Item | Notes |
 |---|---|
 | MGN9H block + **standard 100 mm MGN9 rail** | No cutting. The rail sits against the inside face of the micrometer bracket and runs out through a notch under the end wall, ending flush with the end of the base. The base needs the usual 100 mm hole layout: **holes 10 mm from each end on a 20 mm pitch** (10, 30, 50, 70, 90). Check this on arrival. The base screws into the first four holes; the fifth is under the end wall and stays empty. Ask for Z0 or Z1 preload, not ZF |
-| Micrometer head | Y and Z: Mitutoyo 148-801 (0–13 mm, 9.5 mm stem, spherical tip) or a cheap 0–13 mm head |
+| Micrometer head | **0–25 mm on every axis.** Mitutoyo 150-801 (10 mm stem, spherical tip), or a cheap 0–25 mm head with a 9.5, 10 or 12 mm plain stem |
 | Ø3 × 50 mm hardened dowel pin | Spring guide rod |
-| Compression spring | Bore at least 3.3 mm, outside diameter at most 6.5 mm, free length about 50 mm, 0.2–0.5 N/mm. A hardware-store assortment is fine |
+| Compression spring | Bore at least 3.3 mm, outside diameter at most 6.5 mm, free length about 50 mm, **solid length ≤ 10 mm** (squeezed to about 13 mm at 25 mm travel), 0.2–0.5 N/mm. A hardware-store assortment is fine |
 | Contact pad for the carriage | Ø4 hardened dowel pin with a flat end for a **spherical-tip** head. A Ø4 steel ball for a **flat-tip** head. One curved surface, one flat |
 | Screws | 4 × M3×10 (rail); 4 × M3×8 (carriage to block); 1 × M3×25 (micrometer pinch); 4 × M4×14 (axis to plate); 4 × 1/4-20 × 3/4" with washers (plate to breadboard) |
 
@@ -63,7 +63,7 @@ STLs are in `stl/stageN_*`, already laid flat for printing. Files in each folder
 1. **Feel.** Turn the knob through the full stroke. Motion should be smooth, with no tight spots and no knocking [pass/fail].
 2. **Reversal (backlash).** Go 0.5 mm forward, read; 0.5 mm back, read; repeat 5 times [< 5 µm lost motion].
 3. **Small steps.** 10 steps of one division (10 µm) each, in both directions [each step 10 ± 3 µm, no jumps].
-4. **Scale.** 0 → 10 mm in 1 mm steps, indicator against micrometer [total error < 20 µm].
+4. **Scale.** 0 → 25 mm in 1 mm steps, indicator against micrometer [total error < 20 µm].
 5. **Straightness.** Indicator against the side of the carriage while you travel the full stroke [< 20 µm sideways]. This mostly checks the printed rail groove.
 6. **Stiffness.** Hang 100 g (about 1 N) on a string over the side edge of the carriage, then over its end [< 10 µm sideways, < 5 µm vertically]. If it fails, move the indicator onto the AxisBase and the base plate to find which part is bending.
 7. **Return to contact.** Pull the carriage off the micrometer by hand and let it snap back, 5 times [returns within 2 µm].
@@ -93,7 +93,7 @@ This is your highest-priority motion, so it comes before Z. It is tested lying f
 
 ### Buy
 - A second rail + block, contact pad, rod and spring.
-- **Axial micrometer: Mitutoyo 150-801** (0–25 mm, 10 mm stem, spherical tip; use sleeve 1e) or another 0–13 mm head.
+- **Axial micrometer: Mitutoyo 150-801** (0–25 mm, 10 mm stem, spherical tip; use sleeve 1e) or another 0–25 mm head.
 - Screws:
   - 4 × M4×10 (clamp to carriage).
   - 4 × M4×25 (strap). The length depends on the rod. Screw length = 6 mm strap + the gap to the clamp + no more than 6 mm of thread. **It must not reach the carriage plate.**
@@ -121,7 +121,7 @@ This is your highest-priority motion, so it comes before Z. It is tested lying f
 
 ### Buy
 - A third rail + block, rod and pad.
-- Micrometer: 148-801 or a cheap head.
+- Micrometer: 0–25 mm (150-801 or a cheap head).
 - **A stiffer spring.** It has to lift everything above the Z carriage.
 - Screws: 4 × M4×10 (bracket foot to Y carriage); 4 × M4×14 (Z base to bracket wall).
 
