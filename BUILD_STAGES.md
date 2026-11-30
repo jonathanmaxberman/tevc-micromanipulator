@@ -160,6 +160,8 @@ Screws:
 3. Set the angle to 45° and tighten the pinch screw.
 
 ### Tests
+If the tilt lock slips or the angle sags, see the index pin and steel shaft in [IDEAS.md](IDEAS.md) (ideas 1 and 2).
+
 1. **Tilt lock.** 2 N sideways at the tip [no slip].
 2. **Swing out and back.** Loosen, swing up 90° as for a pipette change, swing back to a pencil mark, lock. Record the tip position error. This sets how much a stop collar is needed (plan, section 6).
 3. **Whole-unit stiffness and drift at the pipette tip**, 45° [record; this is the baseline the aluminum unit must beat].

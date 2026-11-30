@@ -36,6 +36,7 @@ An open-hardware manual micromanipulator for **two-electrode voltage clamp (TEVC
 |---|---|
 | `PLAN.md` | Full design plan: requirements, architecture, the printed then machined path, aluminum machining notes, open questions |
 | `BUILD_STAGES.md` | Staged build and test guide |
+| `IDEAS.md` | Improvements not yet adopted (tilt index pin, steel shaft, CF filament, …) |
 | `BOM.md` | Bill of materials: cheap parts for both units now, expensive parts staged |
 | `stl/` | Print-ready STLs, laid on their print faces, numbered by stage and assembly order |
 | `cad/TEVC_MM_assembly_right45.step` | Full right-hand assembly as STEP, readable by any CAD program. `BUY_*` and `REF_*` bodies are stand-ins for bought parts and the electrode |
