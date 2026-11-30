@@ -23,7 +23,7 @@ An open-hardware manual micromanipulator for **two-electrode voltage clamp (TEVC
 
 | Stage | What | Parts |
 |---|---|---|
-| 1 | Base plate + Y axis. Proves the generic linear module | [`stl/stage1_Y_axis_and_base`](stl/stage1_Y_axis_and_base) · [BOM](BOM_stage1.md) |
+| 1 | Base plate + Y axis. Proves the generic linear module | [`stl/stage1_Y_axis_and_base`](stl/stage1_Y_axis_and_base) · [BOM](BOM.md) |
 | 2 | Insert/retract axis + electrode clamp, bench-tested flat on the base plate | [`stl/stage2_axial_axis`](stl/stage2_axial_axis) |
 | 3 | Z axis | [`stl/stage3_Z_axis`](stl/stage3_Z_axis) |
 | 4 | Tilt joint → complete unit | [`stl/stage4_tilt_joint`](stl/stage4_tilt_joint) |
@@ -36,7 +36,7 @@ An open-hardware manual micromanipulator for **two-electrode voltage clamp (TEVC
 |---|---|
 | `PLAN.md` | Full design plan: requirements, architecture, the printed then machined path, aluminum machining notes, open questions |
 | `BUILD_STAGES.md` | Staged build and test guide |
-| `BOM_stage1.md` | Stage 1 bill of materials with sources |
+| `BOM.md` | Bill of materials: cheap parts for both units now, expensive parts staged |
 | `stl/` | Print-ready STLs, laid on their print faces, numbered by stage and assembly order |
 | `cad/TEVC_MM_assembly_right45.step` | Full right-hand assembly as STEP, readable by any CAD program. `BUY_*` and `REF_*` bodies are stand-ins for bought parts and the electrode |
 | `cad/TEVC_MM_assembly_right45.sc` | The same design in SolidCraft's native format |

@@ -1,5 +1,7 @@
 # Staged build: print and test one axis at a time
 
+What to order, and when, is in [BOM.md](BOM.md).
+
 Each stage adds one axis. Every stage ends with a go/no-go test, so a problem is found and fixed before the next parts are printed. Stage 1 matters most: Y, Z and the axial axis all use the same linear module, so **stage 1 checks the design of all three.**
 
 STLs are in `stl/stageN_*`, already laid flat for printing. Files in each folder are numbered in assembly order.
